@@ -1,0 +1,15 @@
+# Local preferences and user images
+settings.xml
+*.tmp
+*.log
+
+# Generated binaries and test output
+*.exe
+*.zip
+test-results.txt
+preview.png
+placement-preview.png
+placement-background.png
+
+# Release assets are uploaded through GitHub Releases
+release/
