@@ -1,4 +1,4 @@
-# FC Input Studio v0.7.0
+# FC Input Studio v0.7.1
 
 **지형 제작** · Windows용 키보드 ↔ 패드 입력 오버레이
 
@@ -8,7 +8,7 @@
 
 원하는 폴더에 넣고 실행하세요. 설치나 압축 해제는 필요 없습니다.
 
-[최신 개발 소스 ZIP](https://github.com/gamebrother416/fc-input-studio/releases/download/v0.7.0/FCInputStudio-v0.7.0-source.zip)
+[최신 개발 소스 ZIP](https://github.com/gamebrother416/fc-input-studio/releases/download/v0.7.1/FCInputStudio-v0.7.1-source.zip)
 
 최신 소스는 별도 첨부 ZIP입니다. 저장소의 개별 소스 파일과 자동 생성 Source code 압축은 이전 버전입니다.
 
@@ -56,3 +56,8 @@ Copyright (c) 2026 지형. MIT License. 사용·수정·상업적 이용·재배
 ## 개발
 
 소스 ZIP을 압축 해제하고 Windows에서 build.ps1로 빌드합니다. FCInputOverlay.exe --self-test로 자체 검사를 실행합니다. 실제 게임 성능을 측정하는 검사는 아닙니다.
+
+
+## v0.7.1 관리자 권한
+실행 시 Windows 관리자 권한 요청 창이 나타납니다. 승인해야 실행되며 취소하면 실행되지 않습니다. 일반 사용자 계정은 관리자 계정 인증이 필요할 수 있습니다.
+
